@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Простой и аккуратный сайт</title>
+    <style>
+        /* Базовые сбросы и стили для всего сайта */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa; /* Очень светлый серый фон */
+            color: #212529; /* Темно-серый цвет текста для контраста */
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Контейнер-обертка для контента, чтобы не растягивался на весь экран */
+        .wrapper {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            width: 100%;
+            flex: 1; /* Занимает все доступное место, прижимая футер вниз */
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Шапка сайта */
+        header {
+            background-color: #ffffff; /* Белый фон */
+            padding: 30px 40px;
+            border-radius: 12px 12px 0 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+            border-bottom: 3px solid #4dabf7; /* Акцентная линия */
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: #0b3b5c; /* Темно-синий */
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #6c757d; /* Серый для подзаголовка */
+        }
+
+        /* Основная область с описанием */
+        main {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 0 0 12px 12px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            flex: 1;
+            margin-bottom: 20px;
+        }
+
+        .description h2 {
+            font-size: 2rem;
+            color: #0b3b5c;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .description p {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            color: #2c3e50;
+        }
+
+        /* Пример блока с дополнительным контентом для наглядности */
+        .info-box {
+            background-color: #e7f3ff;
+            border-left: 5px solid #4dabf7;
+            padding: 20px 25px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+
+        .info-box h3 {
+            color: #0b3b5c;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .info-box p {
+            margin-bottom: 0;
+            color: #2c3e50;
+        }
+
+        /* Подвал (футер) */
+        footer {
+            background-color: #2c3e50; /* Темный фон для контраста */
+            color: #f1f9ff;
+            padding: 25px 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+            font-size: 1rem;
+            margin-top: 20px;
+        }
+
+        footer p {
+            margin-bottom: 5px;
+        }
+
+        footer a {
+            color: #a8d8ff;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        footer a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        /* Адаптивность для мобильных */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            main {
+                padding: 25px;
+            }
+            .wrapper {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <!-- ЗАГОЛОВОК (HEADER) -->
+        <header>
+            <h1>Мой аккуратный сайт</h1>
+            <p>Добро пожаловать! Здесь просто и понятно.</p>
+        </header>
+
+        <!-- ОСНОВНОЙ КОНТЕНТ (DESCRIPTION) -->
+        <main>
+            <section class="description">
+                <h2>Описание</h2>
+                <p>
+                    Это пример простого сайта, созданного с использованием HTML и базовых CSS-стилей.
+                    Мы постарались сделать его читабельным и приятным для глаз. Здесь мягкий фон,
+                    комфортный размер шрифта и достаточно воздуха между элементами.
+                </p>
+                <p>
+                    Основная цель — показать структуру: заголовок сверху, основная часть с описанием
+                    в центре и подвал (футер) внизу. Сайт адаптируется под мобильные устройства
+                    благодаря медиа-запросам.
+                </p>
+
+                <!-- Небольшой блок с дополнительной информацией (для красоты) -->
+                <div class="info-box">
+                    <h3>✨ Это просто</h3>
+                    <p>
+                        Вы можете легко изменить этот текст, цвета и размеры под свои нужды. 
+                        Стили намеренно сделаны базовыми, чтобы их можно было быстро понять и настроить.
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <!-- ФУТЕР (FOOTER) -->
+        <footer>
+            <p>&copy; 2025 Мой простой сайт. Все права защищены.</p>
+            <p>Создано с ❤️ для обучения. <a href="#">Политика конфиденциальности</a></p>
+        </footer>
+    </div>
+</body>
+</html>
